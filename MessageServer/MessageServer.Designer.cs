@@ -1,6 +1,6 @@
 ﻿namespace MessageServer
 {
-    partial class Service1
+    partial class MessageServer
     {
         /// <summary> 
         /// Required designer variable.
